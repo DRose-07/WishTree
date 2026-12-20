@@ -1,0 +1,31 @@
+{
+  "header": {
+    "uuid": "e9e2bd4d-d656-44a6-85b1-bd82bbec936d",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "description": "钻石雨、穿山炮和木屋",
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ],
+    "name": "许愿柳 · 资源包"
+  },
+  "modules": [
+    {
+      "version": [
+        0,
+        1,
+        0
+      ],
+      "type": "resources",
+      "description": "",
+      "uuid": "7717afb1-f7d9-4620-85be-793bb3001a5d"
+    }
+  ],
+  "format_version": 1,
+  "dependencies": []
+}

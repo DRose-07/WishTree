@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "wishtree",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "wishtree_willow": {
+      "textures": "textures/items/willow"
+    }
+  }
+}

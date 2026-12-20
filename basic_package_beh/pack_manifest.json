@@ -1,0 +1,31 @@
+{
+  "modules": [
+    {
+      "description": "",
+      "type": "data",
+      "uuid": "dc53d544-8a0e-4352-8bf4-1664bdb56576",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "header": {
+    "description": "钻石雨、穿山炮和木屋",
+    "name": "许愿柳 · 行为包",
+    "uuid": "00d2e2ff-f16b-4f0e-9c82-105a14d7a635",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ]
+  },
+  "dependencies": [],
+  "format_version": 1
+}
