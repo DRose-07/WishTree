@@ -112,8 +112,10 @@ class ServerHandler(api.GetServerSystemCls()):
 
     def use(self, args):
         pid = args.get("playerId") or args.get("entityId")
+        # ServerItemUseOnEvent also reports the item name directly on the event.
         item = args.get("itemDict") or args.get("item") or {}
-        if not pid or (item.get("newItemName") or item.get("itemName")) != ITEM:
+        name = args.get("itemName") or item.get("newItemName") or item.get("itemName")
+        if not pid or name != ITEM:
             return
         now = time.time()
         if now - self.last.get(pid, 0) < 0.6:
